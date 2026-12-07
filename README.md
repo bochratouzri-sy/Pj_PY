@@ -1,6 +1,6 @@
 <div align="center">
   <img src="logo.png" alt="Logo Suivi de Consommation" width="100"/>
-  <h1>Rapport de Projet — Suivi et Analyse de Consommation<br><center> (Eau & Électricité)</center>center></h1>
+  <h1>Rapport de Projet — Suivi et Analyse de Consommation<br><center> (Eau & Électricité)</center></h1>
   <p><b>Modélisation hybride, analyse exploratoire et application web interactive pour les ménages tunisiens (SONEDE & STEG)</b></p>
 </div>
 
