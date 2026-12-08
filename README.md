@@ -107,11 +107,10 @@ Pj_PY/
 ├── logo.png                      # Logo de l'application
 └── TEST.xlsb                     # Fichier de test pour l'import par lot
 ---
-## <b>6. Installation et Exécution</b>
+## 6. Installation et Exécution
 
----
 
-### <b>6.1. Prérequis</b>
+### 6.1. Prérequis
 
 Le projet nécessite **Python** ainsi que les bibliothèques utilisées dans les différents scripts (`donnees.py`, `etape2_analyse.py`, `fonctions.py`, `collecte.py`, `regenerer_dataset.py` et `app.py`) :
 
@@ -129,6 +128,7 @@ Dans le terminal, exécuter :
 
 ```bash
 pip install numpy pandas scikit-learn streamlit openpyxl matplotlib seaborn
+---
 ### 6.3. Lancement de l'application
 ```text
 Se placer dans le dossier du projet puis exécuter :streamlit run app.py
