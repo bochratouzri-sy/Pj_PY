@@ -8,12 +8,13 @@
 
 ## 1. Introduction et Contexte du Projet
 
-La maîtrise des dépenses en eau et en électricité représente un enjeu concret pour les ménages tunisiens face à la tarification progressive, aux variations saisonnières et aux écarts de consommation selon le profil du logement. Ce projet vise à concevoir une application web interactive (**Streamlit**) accompagnée d'un pipeline de traitement des données et de modélisation pour suivre les relevés de compteurs (**SONEDE** pour l'eau et **STEG** pour l'électricité) à travers quatre fonctionnalités principales :
+La maîtrise des dépenses en eau et en électricité représente un enjeu concret pour les ménages tunisiens face à la tarification progressive, aux variations saisonnières et aux écarts de consommation selon le profil du logement. Ce projet vise à concevoir une application web interactive (**Streamlit**) accompagnée d'un pipeline de traitement des données et de modélisation pour suivre les relevés de compteurs (**SONEDE** pour l'eau et **STEG** pour l'électricité) à travers **3 fonctions** principales, complétées par un module de collecte et de suivi historique :
 
-1. **Projection et estimation financière (`fonction1`) :** projette la consommation sur la période de facturation (`nb_mois`), estime le montant de la facture en dinars (**DT**) avec une fourchette d'incertitude et simule l'économie réalisée en cas de baisse de consommation (`-10 %` dans le calcul de base et `0–50 %` via le curseur interactif de `app.py`).
-2. **Analyse comparative par profil et alertes (`fonction2`) :** compare la consommation mensuelle du foyer à celle de ménages de profil comparable (gouvernorat, nombre de personnes, superficie), attribue un niveau (*économe*, *normal*, *élevé*, *gros consommateur*) et génère des alertes explicites en cas de surconsommation marquée (`> 2,5x` la référence), de doublement par rapport à la période précédente ou d'économie potentielle (`ratio > 1,3`).
-3. **Pilotage budgétaire par dichotomie (`fonction3`) :** compare la facture projetée à un budget cible fixé en dinars (DT) et détermine la réduction mensuelle nécessaire (en volume et en pourcentage) pour rester dans l'enveloppe prévue.
-4. **Collecte, import et suivi historique (`collecte.py` & `app.py`) :** enregistre chaque analyse saisie dans un fichier CSV local (`foyers_saisis.csv`) afin d'afficher l'historique mensuel du foyer et permet également l'importation en masse de fichiers `.xlsx` ou `.csv`.
+1. **Projection et estimation financière (`fonction1`) :** projette la consommation sur la période de facturation (`nb_mois`), estime le montant de la facture en dinars (**DT**) avec une fourchette d'incertitude et simule l'économie réalisée en cas de baisse de consommation (`-10 %` dans le calcul de base et `0–50 %` via le curseur interactif de `app.py`)[cite: 3, 5].
+2. **Analyse comparative par profil et alertes (`fonction2`) :** compare la consommation mensuelle du foyer à celle de ménages de profil comparable (gouvernorat, nombre de personnes, superficie), attribue un niveau (*économe*, *normal*, *élevé*, *gros consommateur*) et génère des alertes explicites en cas de surconsommation marquée (`> 2,5x` la référence), de doublement par rapport à la période précédente ou d'économie potentielle (`ratio > 1,3`)[cite: 3].
+3. **Pilotage budgétaire par dichotomie (`fonction3`) :** compare la facture projetée à un budget cible fixé en dinars (DT) et détermine la réduction mensuelle nécessaire (en volume et en pourcentage) pour rester dans l'enveloppe prévue[cite: 3].
+
+En complément de ces 3 fonctions, les modules **`collecte.py` et `app.py`** assurent la collecte, l'importation en masse (`.xlsx` ou `.csv`) et l'enregistrement local des analyses dans `foyers_saisis.csv` afin d'afficher l'historique mensuel du foyer[cite: 5, 6].
 
 ---
 
@@ -107,6 +108,7 @@ Pj_PY/
 └── TEST.xlsb                     # Fichier de test pour l'import par lot
 ---
 ## 6. Installation et Exécution
+---
 ### 6.1. Prérequis
 ```text
 Le projet nécessite Python ainsi que les bibliothèques utilisées dans les différents fichiers.
