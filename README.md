@@ -106,9 +106,11 @@ Pj_PY/
 ├── tableau_de_bord_etape2.png    # Tableau de bord issu de l'analyse exploratoire
 ├── logo.png                      # Logo de l'application
 └── TEST.xlsb                     # Fichier de test pour l'import par lot
----
-## 6. Installation et Exécution
+```
 
+---
+
+## 6. Installation et Exécution
 
 ### 6.1. Prérequis
 
@@ -122,14 +124,22 @@ Le projet nécessite **Python** ainsi que les bibliothèques utilisées dans les
 
 ---
 
-### <b>6.2. Installation des bibliothèques</b>
+### 6.2. Installation des bibliothèques
 
 Dans le terminal, exécuter :
 
 ```bash
 pip install numpy pandas scikit-learn streamlit openpyxl matplotlib seaborn
+```
+
 ---
+
 ### 6.3. Lancement de l'application
-```text
-Se placer dans le dossier du projet puis exécuter :streamlit run app.py
+
+Se placer dans le dossier du projet puis exécuter :
+
+```bash
+streamlit run app.py
+```
+
 L'application s'ouvre ensuite dans le navigateur et permet à l'utilisateur d'accéder aux différentes fonctionnalités de suivi et d'analyse.
