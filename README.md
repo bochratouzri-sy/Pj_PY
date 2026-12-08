@@ -107,19 +107,19 @@ Pj_PY/
 ├── logo.png                      # Logo de l'application
 └── TEST.xlsb                     # Fichier de test pour l'import par lot
 ---
-## 6. Installation et Exécution
+## **6. Installation et Exécution**
+
 ---
-### 6.1. Prérequis
-```text
-Le projet nécessite Python ainsi que les bibliothèques utilisées dans les différents fichiers.
-Les principales bibliothèques sont :
-NumPy
-Pandas
-Scikit-learn
-Streamlit
-Openpyxl
-Matplotlib et Seaborn (pour les graphiques, si utilisés dans le script d'analyse)
-```
+
+### **6.1. Prérequis**
+
+Le projet nécessite **Python** ainsi que les bibliothèques utilisées dans les différents scripts (`donnees.py`, `etape2_analyse.py`, `fonctions.py`, `collecte.py`, `regenerer_dataset.py` et `app.py`) :
+
+* **NumPy** et **Pandas** (manipulation des données et calculs numériques)
+* **Scikit-learn** (modèles de régression, validation croisée et benchmarks)
+* **Streamlit** (interface web interactive)
+* **Openpyxl** (lecture et écriture des fichiers Excel `.xlsx`)
+* **Matplotlib** et **Seaborn** (graphiques et tableau de bord d'analyse exploratoire)
 ---
 ### 6.2. Installation des bibliothèques
 ```text
