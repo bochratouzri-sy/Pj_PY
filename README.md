@@ -106,6 +106,7 @@ Pj_PY/
 ---
 ## 6. Installation et Exécution
 ### 6.1. Prérequis
+```text
 Le projet nécessite Python ainsi que les bibliothèques utilisées dans les différents fichiers.
 Les principales bibliothèques sont :
 NumPy
@@ -114,10 +115,14 @@ Scikit-learn
 Streamlit
 Openpyxl
 Matplotlib et Seaborn (pour les graphiques, si utilisés dans le script d'analyse)
+```
 ---
 ### 6.2. Installation des bibliothèques
+```text
 Dans le terminal, exécuter : pip install numpy pandas scikit-learn streamlit openpyxl matplotlib seaborn
+```
 ---
 ### 6.3. Lancement de l'application
+```text
 Se placer dans le dossier du projet puis exécuter :streamlit run app.py
 L'application s'ouvre ensuite dans le navigateur et permet à l'utilisateur d'accéder aux différentes fonctionnalités de suivi et d'analyse.
