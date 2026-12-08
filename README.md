@@ -91,7 +91,7 @@ Chaque composant a été sélectionné après comparaison expérimentale entre p
 ---
 
 ## 5. Architecture du Dépôt et Utilisation
-
+```text
 Pj_PY/
 ├── app.py                        # Interface web interactive (Streamlit)
 ├── collecte.py                   # Enregistrement local des analyses (CSV)
@@ -102,6 +102,7 @@ Pj_PY/
 ├── dataset_regenere.xlsx         # Jeu de données final (1 028 lignes)
 ├── tableau_de_bord_etape2.png    # Visualisations de l'analyse exploratoire
 └── logo.png                      # Logo de l'application
+```
 ---
 ## 6. Installation et Exécution
 ### 6.1. Prérequis
