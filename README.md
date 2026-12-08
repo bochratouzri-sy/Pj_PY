@@ -92,7 +92,6 @@ Chaque composant a été sélectionné après comparaison expérimentale entre p
 
 ## 5. Architecture du Dépôt et Utilisation
 
-```text
 Pj_PY/
 ├── app.py                        # Interface web interactive (Streamlit)
 ├── collecte.py                   # Enregistrement local des analyses (CSV)
@@ -103,3 +102,21 @@ Pj_PY/
 ├── dataset_regenere.xlsx         # Jeu de données final (1 028 lignes)
 ├── tableau_de_bord_etape2.png    # Visualisations de l'analyse exploratoire
 └── logo.png                      # Logo de l'application
+---
+## 6. Installation et Exécution
+### 6.1. Prérequis
+Le projet nécessite Python ainsi que les bibliothèques utilisées dans les différents fichiers.
+Les principales bibliothèques sont :
+NumPy
+Pandas
+Scikit-learn
+Streamlit
+Openpyxl
+Matplotlib et Seaborn (pour les graphiques, si utilisés dans le script d'analyse)
+---
+### 6.2. Installation des bibliothèques
+Dans le terminal, exécuter : pip install numpy pandas scikit-learn streamlit openpyxl matplotlib seaborn
+---
+### 6.3. Lancement de l'application
+Se placer dans le dossier du projet puis exécuter :streamlit run app.py
+L'application s'ouvre ensuite dans le navigateur et permet à l'utilisateur d'accéder aux différentes fonctionnalités de suivi et d'analyse.
